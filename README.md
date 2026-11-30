@@ -1,35 +1,70 @@
-<h1 align="center">Hi 👋, I'm Aadeesh</h1>
-<h3 align="center">A Computer Science Engineering student passionate about AI, IoT, and software development.</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aadeeshsh15-netizen&label=Profile%20views&color=0e75b6&style=flat" alt="aadeeshsh15-netizen" /> </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=180&section=header&text=Aadeesh%20Sharma&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20IoT%20%2F%20Software%20Engineering&descAlignY=65&descSize=17" alt="Aadeesh Sharma — AI, IoT and Software Engineering"/>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aadeeshsh15-netizen" alt="aadeeshsh15-netizen" /></a> </p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aadeesh-sharma-6a3069377)
+[![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aadeeshsh15@gmail.com)
+[![Profile views](https://komarev.com/ghpvc/?username=aadeeshsh15-netizen&color=2563eb&style=for-the-badge)](https://github.com/aadeeshsh15-netizen)
 
-- 🔭 I’m currently working on **PLATO, an AI personal assistant**
+</div>
 
-- 🌱 I’m currently learning **Data Structures & Algorithms, React, TypeScript, and AI development**
+## 01 / About
 
-- 👯 I’m looking to collaborate on **AI, IoT, and open-source projects**
+Computer Science Engineering student interested in building intelligent systems that solve practical problems. I work across AI agents, connected devices and software engineering, with an emphasis on experimentation and useful prototypes.
 
-- 🤝 I’m looking for help with **AI agents, LLM integration, and intelligent systems**
+- **Currently building:** PLATO — a modular personal AI assistant.
+- **Exploring:** LLM integration, agent architectures, automation and edge computing.
+- **Learning:** Data structures, React and TypeScript.
+- **Open to:** AI, IoT and open-source collaborations.
 
-- 💬 Ask me about **C++, C, Java, JavaScript, TypeScript, IoT, and Arduino**
+## 02 / Project lab
 
-- 📫 How to reach me **aadeeshsh15@gmail.com**
+| Project | What it does | Focus |
+| :--- | :--- | :--- |
+| **PLATO** | Modular personal AI assistant with persistent memory | AI agents |
+| **AI Stream Clipper** | Detects stream highlights and generates vertical clips with captions; in development | Media automation |
+| **Self-healing water network** | Simulates leak detection and automatic valve rerouting | IoT / simulation |
+| **TRACE-X** | Investigation graph concept for connecting information | Graph systems |
+| **Resume ATS Analyzer** | Resume analysis and matching | Applied AI |
 
-- ⚡ Fun fact **I think I'm funny**
+Projects listed here include prototypes and work in progress, not just published repositories.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/ aadeesh-sharma-6a3069377" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/ aadeesh-sharma-6a3069377" height="30" width="40" /></a>
-<a href="https://instagram.com/aadee_shhh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aadee_shhh" height="30" width="40" /></a>
-</p>
+## 03 / Technology stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+**Languages**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aadeeshsh15-netizen&show_icons=true&locale=en&layout=compact" alt="aadeeshsh15-netizen" /></p>
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python)
+![C](https://img.shields.io/badge/C-161B22?style=for-the-badge&logo=c)
+![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=for-the-badge&logo=cplusplus)
+![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aadeeshsh15-netizen&show_icons=true&locale=en" alt="aadeeshsh15-netizen" /></p>
+**Tools & platforms**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aadeeshsh15-netizen&" alt="aadeeshsh15-netizen" /></p>
+![Arduino](https://img.shields.io/badge/Arduino-161B22?style=for-the-badge&logo=arduino)
+![ESP32](https://img.shields.io/badge/ESP32-161B22?style=for-the-badge&logo=espressif)
+![SQLite](https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite)
+![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=for-the-badge&logo=streamlit)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-161B22?style=for-the-badge&logo=ffmpeg)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git)
+
+## 04 / GitHub activity
+
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aadeeshsh15-netizen&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadeeshsh15-netizen&layout=compact&theme=github_dark&hide_border=true" alt="Repository languages"/>
+<img width="85%" src="https://streak-stats.demolab.com/?user=aadeeshsh15-netizen&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
+</div>
+
+---
+
+<div align="center">
+
+**Always learning. Always building.**
+
+[Explore my repositories](https://github.com/aadeeshsh15-netizen?tab=repositories) · [Get in touch](mailto:aadeeshsh15@gmail.com)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=90&section=footer" alt=""/>
+
+</div>
